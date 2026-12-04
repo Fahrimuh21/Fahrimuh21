@@ -6,7 +6,7 @@ Saya mahasiswa **Informatika Semester 3 di Universitas Diponegoro** yang memilik
 
 ### Keahlian & Teknologi
 - **Languages:** JavaScript, Go (Golang), PHP  
-- **Frameworks:** Laravel, Gin 
+- **Frameworks:** Laravel, Gin, Vue.js
 - **Web:** HTML5, CSS3  
 - **Tools & Collaboration:** Git, GitHub  
 
