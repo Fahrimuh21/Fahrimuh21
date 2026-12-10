@@ -1,6 +1,6 @@
 ### Hi there, I'm Fahri!  
 
-Saya mahasiswa **Informatika Semester 3 di Universitas Diponegoro** yang memiliki minat besar di bidang **pemrograman, pengembangan web, dan sistem terintegrasi**. saya juga sangat tertarik dengan dunia Back End Golang Developer & UI UX Designer.
+Saya mahasiswa **Informatika Semester 5 di Universitas Diponegoro** yang memiliki minat besar di bidang **pemrograman, pengembangan web, dan sistem terintegrasi**. saya juga sangat tertarik dengan dunia Back End Golang Developer & UI UX Designer.
 
 ---
 
